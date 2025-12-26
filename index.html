@@ -1,0 +1,192 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practice Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>This is my Practice Project</h1>
+  <hr>
+  <a href="https://www.youtube.com/watch?v=QcQpqWhTBCE&list=RDhD0vuSJxzmc&index=2">Chikini Chameli</a>
+  <br>
+  <br>
+  <img src="https://picsum.photos/300" alt="Random Image">
+  <hr>
+  <ol>
+    <li>First Item</li>
+    <li>Second Item
+      <ul>
+        <li>Subitem A</li>
+        <li>Subitem B</li>
+        <li>Subitem C</li>
+      </ul>
+    </li>
+    <li>Third Item
+      <ul>
+        <li>Subitem One</li>
+        <li>Subitem Two
+          <ol>
+            <li>Sub-subitem 1</li>
+            <li>Sub-subitem 2</li>
+            <li>Sub-subitem 3</li>
+          </ol>
+        </li>
+        <li>Subitem Three
+          <ol>
+            <li>Sub-subitem A</li>
+            <li>Sub-subitem B</li>
+            <li>Sub-subitem C</li>
+            <dl>
+              <dt>HTML</dt>
+              <dd>Markup Language</dd>
+            </dl>
+          </ol>
+        </li>
+    </li>
+    <script src="script.js"></script>
+  </ol>
+  <hr>
+
+  <form action="/submit" method="post">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required placeholder="Enter User Name">
+    <br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required placeholder="Enter mail id">
+    <br>
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required placeholder="password add madoo">
+    <br>
+    <label for="verify">Are You Learning Frontend:</label>
+    <input type="radio" id="yes" name="verify" value="yes "> YES
+    <input type="radio" id="no" name="verify" value="no"> NO
+    <br>
+    <label htmlFor="country" className="form-label">Course Rating:</label>
+    <select name="country" id="country" className="form-select">
+      <option value="ok ok">ok ok</option>
+      <option value="India">Good</option>
+      <option value="USA">Best</option>
+      <option value="UK">Excellent</option>
+    </select>
+    <br>
+    <label for="bio">I agree to the Frontend Class Its Excellent:</label>
+    <input type="checkbox" id="frontend" name="frontend" value="yes"> Yes
+    <input type="checkbox" id="frontend" name="frontend" value="no"> No 
+    <br>
+    <input type="submit" value="Submit">
+    <button type="reset">Clear Form</button>
+
+  </form>
+  <pre>
+This         text
+keeps   spaces
+and new lines
+</pre>
+
+
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile Portal</title>
+</head>
+
+<body>
+  <header>
+    <h1>Student Profile Portal</h1>
+    <p>This is a sample Project to demonstrate the HTML structure.</p>
+  </header>
+  <nav>
+    <a href="#home">Home</a> |
+    <a href="#about">About</a> |
+    <a href="#skills">Skills</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <br>
+  <hr>
+
+  <main>
+    <section id="home">
+      <h2>Welcome to My Profile</h2>
+      <p>This is the home section of my student profile portal.</p>
+    </section>
+    <section id="about">
+      <h2>About Me</h2>
+
+      <p>Hi My Name is Abhishek recently passed out and i am learning a course. I am passionate about coding and problem-solving and enjoy building practical applications using technologies like Java, JavaScript, and React. </p>
+    </section>
+    <section id="skills">
+      <h3>My Skills </h3>
+
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>Node.js</li>
+      </ul>
+    </section>
+    <section id="gallery">
+      <h3>My Gallery </h3>
+      <img src="https://images.pexels.com/photos/533923/pexels-photo-533923.jpeg" alt=" Image" width="300" height="200">
+      <img src="https://images.pexels.com/photos/323705/pexels-photo-323705.jpeg" alt=" Image" width="300" height="200">
+    </section>
+    <br>
+    <hr>
+    <h3>Contact Me</h3>
+    <section id="contact">
+      <form action="/submit" method="post">
+        <label>Username:
+          <input type="text" id="username" name="username" required placeholder="Enter your username">
+        </label>
+        <br>
+        <label>Email:
+          <input type="email" id="email" name="email" required placeholder="Enter your email">
+        </label>
+        <br>
+        <label>
+          Gender:
+          <input type="radio" name="gender" value="male"> Male
+          <input type="radio" name="gender" value="female"> Female
+        </label>
+        <h4>Specialization</h4>
+        <input type="checkbox" id="frontend" name="frontend" value="frontend"> Frontend
+        <br>
+        <input type="checkbox" id="backend" name="backend" value="backend"> Backend
+        <br>
+        <br>
+                <textarea id="message" name="message" rows="4" cols="30" placeholder="Your Message Here..."></textarea>
+
+        <br>  
+
+
+        <button type="submit" value="Submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+    </section>
+    <br>
+    <hr>
+    <h4>Hobbies</h4>
+      <ul>
+        <li>Traveling</li>
+        <li>Coding</li>
+        <li>Music</li>
+        <li>Sports</li>
+      </ul>
+    <h5>Thank You for Visiting My Profile Portal</h5>
+  </main>
+  <footer>
+    <p>Copyright text</p>
+</body>
+
+</html>
